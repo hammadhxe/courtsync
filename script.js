@@ -68,23 +68,12 @@
     }
   }
 
-  // Current section in the nav
-  var links = document.querySelectorAll('.nav-links a');
-  if ('IntersectionObserver' in window && links.length) {
-    var map = {};
-    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
-    var so = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting && en.target.id === 'top') {
-          links.forEach(function (a) { a.removeAttribute('aria-current'); });
-        } else if (en.isIntersecting && map[en.target.id]) {
-          links.forEach(function (a) { a.removeAttribute('aria-current'); });
-          map[en.target.id].setAttribute('aria-current', 'location');
-        }
-      });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    Object.keys(map).concat(['top']).forEach(function (id) { var el = document.getElementById(id); if (el) so.observe(el); });
-  }
+  // Current page in the nav (each page is its own file)
+  var here = location.pathname.replace(/\/+$/, '').replace(/\.html$/, '').split('/').pop();
+  document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(function (a) {
+    var target = (a.getAttribute('href') || '').replace(/\.html$/, '');
+    if (here && target === here) a.setAttribute('aria-current', 'page');
+  });
 
   // Demo video: shows a play button only when a YouTube code is set in index.html
   var fig = document.getElementById('video-box');
