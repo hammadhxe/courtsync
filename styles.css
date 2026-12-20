@@ -421,3 +421,12 @@ a { color: inherit; }
 .press-shot { margin: 0; }
 .press-shot img { width: 100%; height: auto; border-radius: var(--r-2xl); border: 1px solid var(--line); display: block; }
 @media (prefers-reduced-motion: reduce) { .explore-card:hover, .next-link:hover { transform: none; } }
+
+/* Guides and About */
+.article { max-width: 720px; margin-inline: auto; display: grid; gap: var(--s-200); }
+.article h2 { margin: var(--s-200) 0 0; font-weight: 400; }
+.article p { margin: 0; color: var(--ink-soft); }
+.plain-list { margin: 0; padding-left: var(--s-300); display: grid; gap: var(--s-100); color: var(--ink-soft); }
+.plain-list b { color: var(--ink); font-weight: 700; }
+.section--paper2 + .next-strip { padding-top: var(--s-600); }
+@media (min-width: 1000px) { .explore-grid { grid-template-columns: repeat(3, 1fr); } }

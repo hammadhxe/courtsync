@@ -72,7 +72,7 @@
   var here = location.pathname.replace(/\/+$/, '').replace(/\.html$/, '').split('/').pop();
   document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(function (a) {
     var target = (a.getAttribute('href') || '').replace(/\.html$/, '');
-    if (here && target === here) a.setAttribute('aria-current', 'page');
+    if (here && (target === here || (target === 'guides' && here.indexOf('guide-') === 0))) a.setAttribute('aria-current', 'page');
   });
 
   // Demo video: shows a play button only when a YouTube code is set in index.html
