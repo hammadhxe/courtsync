@@ -1,0 +1,26 @@
+# CourtSync
+
+> CourtSync is a case management system for lawyers and litigation firms in India, built in Kashmir by a law student, Hammad Altaf Hafiz. It is a web app that installs on a phone like an app. Website: https://court-sync.xyz
+
+## What it does
+- Keeps each case's next court date and full hearing history, updated from the courts.
+- Hearing lists on the phone: today's hearings at 9 AM, tomorrow's at 6 PM, and a calendar of every date.
+- Cause lists matched to a firm's own cases, with live display board notifications when a case is about to be called.
+- Court orders added to each case, with a notification for new ones.
+- Case documents, team tasks, and cases added automatically by the lawyer's name.
+- Works for High Courts, district courts and tribunals.
+- Sign in with an email and a six digit code. No passwords. No limit on the number of lawyers.
+- Each firm gets its own address, name, colours and logo.
+
+## How to get it
+Write to hello@court-sync.xyz. The firm is set up and a free trial is started.
+
+## Pages
+- [Features](https://court-sync.xyz/features)
+- [How it works](https://court-sync.xyz/how-it-works)
+- [Recognition](https://court-sync.xyz/recognition): covered by Bar and Bench and the Indian LegalTech Network; winner of the ILTN x vibecode.law legal tech Vibeathon 2026
+- [Questions](https://court-sync.xyz/questions)
+- [Guide: how to track court dates and hearings](https://court-sync.xyz/guide-court-dates)
+- [Guide: cause lists and live court notifications](https://court-sync.xyz/guide-cause-lists)
+- [Guide: case management software for a small law chamber](https://court-sync.xyz/guide-case-management-small-chamber)
+- [About](https://court-sync.xyz/about)

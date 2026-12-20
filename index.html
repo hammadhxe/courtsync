@@ -27,12 +27,53 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "CourtSync",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web, installable on phones",
-  "description": "Case management for litigation firms in India: next court dates and history, hearing lists, cause lists, team tasks and phone notifications.",
-  "url": "https://court-sync.xyz/"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://court-sync.xyz/#org",
+      "name": "CourtSync",
+      "url": "https://court-sync.xyz/",
+      "logo": "https://court-sync.xyz/logo.png",
+      "email": "hello@court-sync.xyz",
+      "founder": {
+        "@type": "Person",
+        "name": "Hammad Altaf Hafiz",
+        "sameAs": [
+          "https://www.linkedin.com/in/hammadaltaf"
+        ]
+      },
+      "areaServed": "IN",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Jammu and Kashmir",
+        "addressCountry": "IN"
+      },
+      "description": "CourtSync is a legal tech startup from Kashmir. It makes case management software for lawyers and litigation firms in India."
+    },
+    {
+      "@type": "WebSite",
+      "name": "CourtSync",
+      "url": "https://court-sync.xyz/",
+      "publisher": {
+        "@id": "https://court-sync.xyz/#org"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "CourtSync",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, installable on phones",
+      "url": "https://court-sync.xyz/",
+      "description": "Case management system for lawyers and litigation firms in India: next court dates and history, hearing lists, cause lists, orders, team tasks and phone notifications.",
+      "inLanguage": "en-IN",
+      "author": {
+        "@id": "https://court-sync.xyz/#org"
+      },
+      "publisher": {
+        "@id": "https://court-sync.xyz/#org"
+      }
+    }
+  ]
 }
 </script>
 
