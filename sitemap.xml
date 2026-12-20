@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://court-sync.xyz/</loc></url>
+  <url><loc>https://court-sync.xyz/features</loc></url>
+  <url><loc>https://court-sync.xyz/how-it-works</loc></url>
+  <url><loc>https://court-sync.xyz/recognition</loc></url>
+  <url><loc>https://court-sync.xyz/questions</loc></url>
   <url><loc>https://court-sync.xyz/privacy</loc></url>
 </urlset>

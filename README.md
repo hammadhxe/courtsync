@@ -2,8 +2,11 @@
 
 The public site at https://court-sync.xyz. The app lives separately at https://app.court-sync.xyz and is not touched by this repo.
 
+## The pages
+The site has five pages, each its own file: `index.html` (home), `features.html`, `how-it-works.html`, `recognition.html` and `questions.html`, plus `privacy.html`. They show as `court-sync.xyz/features` and so on. Every page repeats the same menu at the top and footer at the bottom, so when you change the menu or the footer, change it in every page. The Recognition page lists articles about CourtSync: to add one, copy an `<article class="press-feature">` block in `recognition.html` and change the date, headline and link.
+
 ## Change the text (no developer needed)
-1. On GitHub, open `index.html`, click the pencil icon.
+1. On GitHub, open the page you want (for example `features.html`), click the pencil icon.
 2. Change the words between the tags. Do not change anything inside `< >`.
 3. Click **Commit changes**. The site updates in about a minute.
 
