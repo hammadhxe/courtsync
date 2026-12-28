@@ -34,3 +34,7 @@ Delete any old parked or URL redirect record on `@` and `www` only. Do not touch
 - https://court-sync.xyz and https://www.court-sync.xyz open the site with a padlock.
 - https://app.court-sync.xyz still opens the app and the login code email arrives.
 - An email sent to hello@court-sync.xyz reaches your inbox.
+
+## The contact form
+
+`contact.html` is the form behind every "Contact us" button. FormSubmit (free, no account) emails each message to hello@court-sync.xyz, then shows `thank-you.html`. The first message ever sent makes FormSubmit email an "Activate Form" link to hello@court-sync.xyz; messages arrive only after that link is clicked. Google Ads counts an enquiry when `/thank-you` is shown, so do not link to that page from anywhere.
